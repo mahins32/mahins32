@@ -1,7 +1,7 @@
-<p><img src="assets/header.svg" width="100%" alt="Saiful Islam Mahin. Reliable machine learning for laser links and power grids. EEE undergraduate, University of Asia Pacific."></p>
+<p><img src="assets/header.svg" width="100%" alt="Saiful Islam Mahin. Reliable machine and deep learning for laser links and power grids. EEE undergraduate, University of Asia Pacific."></p>
 
 Third-year EEE undergraduate at the University of Asia Pacific and research assistant at the Wireless Communication and Artificial Intelligence Lab (WiComAI).
-I build machine learning that stays reliable on two physical systems: free-space optical (FSO) links for 6G and transmission-line protection.
+I use machine learning and deep learning to make two physical systems more reliable: free-space optical (FSO) links for 6G and transmission-line protection.
 Three conference papers in 2026, two as first author.
 
 <p>
@@ -107,6 +107,8 @@ Both areas are work in progress.
 
 | | |
 | :-- | :-- |
-| ML and scientific computing | Python, PyTorch, scikit-learn, NumPy, pandas, Matplotlib, Seaborn |
+| Deep learning models | CNN, BiLSTM, GRU, attention, Transformer, graph neural networks |
+| Methods | Multi-task learning, multi-view fusion, two-stage hybrid networks, conformal prediction for uncertainty |
+| ML and scientific computing | Python, PyTorch, PyTorch Geometric, TensorFlow/Keras, scikit-learn, NumPy, pandas, Matplotlib, Seaborn |
 | Power and optical simulation | MATLAB, Simulink, Simscape Electrical |
 | Hardware and PCB | KiCad, LTspice, Proteus, Arduino |
