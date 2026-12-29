@@ -1,4 +1,4 @@
-<p><img src="assets/header.svg" width="100%" alt="Saiful Islam Mahin. Reliable machine and deep learning for laser links and power grids. EEE undergraduate, University of Asia Pacific."></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/header-phone.svg"><img src="assets/header.svg" width="100%" alt="Saiful Islam Mahin. Reliable machine and deep learning for laser links and power grids. EEE undergraduate, University of Asia Pacific."></picture></p>
 
 Third-year EEE undergraduate at the University of Asia Pacific and research assistant at the Wireless Communication and Artificial Intelligence Lab (WiComAI).
 I use machine learning and deep learning to make two physical systems more reliable: free-space optical (FSO) links for 6G and transmission-line protection.
@@ -13,81 +13,69 @@ Three conference papers in 2026, two as first author.
 
 ## Featured projects
 
-Three open projects on keeping laser links reliable, tested with measured fading records. The graphics replay results from each repository.
+Four open projects on keeping laser links reliable, tested with measured fading and real satellite cloud images. The graphics replay results from each repository.
 
-<table>
-<tr>
-<td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/floor-dark.svg">
-  <img src="assets/floor-light.svg" width="100%" alt="Eight seconds of measured laser power with the predicted safe floor below it and the few misses circled">
+  <img src="assets/floor-light.svg" align="left" width="410" alt="Eight seconds of measured laser power with the predicted safe floor below it and the few misses circled">
 </picture>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/mahins32/fso-safe-power-floor">Safe power floors for laser links</a></h3>
-<p>Predicts how much power a link can count on a few milliseconds from now, and tests whether a margin learned in simulation holds on real links.</p>
-<p><b>Miss rate of 5.0% to 5.2% in all 84 test cases, for a 5% target</b></p>
-<p><a href="https://github.com/mahins32/fso-safe-power-floor">Code</a> · <a href="https://github.com/mahins32/fso-safe-power-floor/blob/main/report/safe_power_floor_report.pdf">Report</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p>Predicts the power a link can count on milliseconds ahead, and tests simulated margins on real links.</p>
+<p><b>Miss rate of 5.0% to 5.2% in all 84 test cases, for a 5% target</b><br>
+<a href="https://github.com/mahins32/fso-safe-power-floor">Code</a> · <a href="https://github.com/mahins32/fso-safe-power-floor/blob/main/report/safe_power_floor_report.pdf">Report</a></p>
+<br clear="both">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/price-dark.svg">
-  <img src="assets/price-light.svg" width="100%" alt="Twelve seconds of a measured laser link: the chosen speed follows the power and the share of lost data settles under the 5% limit">
+  <img src="assets/price-light.svg" align="left" width="410" alt="Twelve seconds of a measured laser link: the chosen speed follows the power and the share of lost data settles under the 5% limit">
 </picture>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/mahins32/fso-risk-controlled-modulation">Risk-controlled adaptive modulation</a></h3>
 <p>Picks the transmission speed when channel feedback arrives late, by putting a price on lost data.</p>
-<p><b>Kept the 5% loss limit in 99% of 224 test cases, with 83% of the ideal throughput</b></p>
-<p><a href="https://github.com/mahins32/fso-risk-controlled-modulation">Code</a> · <a href="https://github.com/mahins32/fso-risk-controlled-modulation/blob/main/report/risk_controlled_modulation_report.pdf">Report</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<p><b>Kept the 5% loss limit in 99% of 224 test cases, with 83% of the ideal throughput</b><br>
+<a href="https://github.com/mahins32/fso-risk-controlled-modulation">Code</a> · <a href="https://github.com/mahins32/fso-risk-controlled-modulation/blob/main/report/risk_controlled_modulation_report.pdf">Report</a></p>
+<br clear="both">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mirrors-dark.svg">
-  <img src="assets/mirrors-light.svg" width="100%" alt="Test flips on a panel of 256 mirrors, and a fault map that sharpens until all 12 broken mirrors are found">
+  <img src="assets/mirrors-light.svg" align="left" width="410" alt="Test flips on a panel of 256 mirrors, and a fault map that sharpens until all 12 broken mirrors are found">
 </picture>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/mahins32/optical-irs-fault-finder">Broken mirror finder for optical IRS</a></h3>
-<p>Finds failed mirrors on an optical reflecting surface from received power alone, while the link keeps carrying data.</p>
-<p><b>97% of faults found after 2 seconds, over 300 simulated panels with measured fading</b></p>
-<p><a href="https://github.com/mahins32/optical-irs-fault-finder">Code</a> · <a href="https://github.com/mahins32/optical-irs-fault-finder/blob/main/report/irs_fault_finder_report.pdf">Report</a></p>
-</td>
-</tr>
-</table>
+<p>Finds failed mirrors on an optical surface from received power alone, while the link keeps carrying data.</p>
+<p><b>97% of faults found after 2 seconds, over 300 simulated panels with measured fading</b><br>
+<a href="https://github.com/mahins32/optical-irs-fault-finder">Code</a> · <a href="https://github.com/mahins32/optical-irs-fault-finder/blob/main/report/irs_fault_finder_report.pdf">Report</a></p>
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/monsoon-dark.svg">
+  <img src="assets/monsoon-light.svg" align="left" width="410" alt="One monsoon day over Bangladesh with real clouds: the laser link moves between eight ground stations, in service 83% of the day against 37% for one fixed station">
+</picture>
+<h3><a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations">Monsoon-aware laser ground stations</a></h3>
+<p>Moves a satellite laser link between eight ground stations in Bangladesh before the clouds arrive.</p>
+<p><b>In service 78% of the 2026 monsoon, against 39% for the best fixed station</b> (6 dB loss allowed in thin ice cloud)<br>
+<a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations">Code</a> · <a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations/blob/main/report/monsoon_ground_stations_report.pdf">Report</a></p>
+<br clear="both">
 
 ## Current research focus
 
 Two open problems I am working on now.
 
-<table>
-<tr>
-<td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
-  <img src="assets/grid-light.svg" width="100%" alt="A nine-bus test grid with two inverters: a fault strikes, the faulted line opens and the estimated range narrows">
+  <img src="assets/grid-light.svg" align="left" width="410" alt="A nine-bus test grid with two inverters: a fault strikes, the faulted line opens and the estimated range narrows">
 </picture>
 <h3>Protection for inverter-rich grids</h3>
-<p>Physics-guided graph learning that finds the faulted line and locates the fault in grids with many inverter-based resources, under realistic measurement errors.</p>
-<p><b>Core gap:</b> inverters keep the fault current small, which weakens relays built for large fault currents, and engineers cannot yet trust a neural network to open a breaker on its own.</p>
-<p><sub>Graph neural networks, conformal prediction, fault location</sub></p>
-</td>
-<td width="50%" valign="top">
+<p>Finding the faulted line and locating the fault with graph neural networks and conformal prediction, in grids with many inverter-based resources.</p>
+<p><b>Core gap:</b> inverters keep fault current small, which weakens classic relays, and engineers cannot yet trust a neural network to open a breaker.</p>
+<br clear="both">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/fso-dark.svg">
-  <img src="assets/fso-light.svg" width="100%" alt="A laser link around a building over an optical reflecting surface, with the receiver naming one of nine modulation formats">
+  <img src="assets/fso-light.svg" align="left" width="410" alt="A laser link around a building over an optical reflecting surface, with the receiver naming one of nine modulation formats">
 </picture>
 <h3>Blind AMC and optical IRS for 6G FSO</h3>
-<p>Uncertainty-aware recognition of nine modulation formats, from BPSK to 256-QAM, on laser links steered by optical reflecting surfaces through turbulence and misalignment.</p>
-<p><b>Core gap:</b> the receiver is not told which format is sent, and a disturbed beam blurs dense formats such as 128-QAM and 256-QAM until they look alike.</p>
-<p><sub>Transformers, automatic modulation classification, optical IRS</sub></p>
-</td>
-</tr>
-</table>
+<p>Uncertainty-aware recognition of nine modulation formats, BPSK to 256-QAM, with Transformers, on laser links steered by an optical IRS.</p>
+<p><b>Core gap:</b> the receiver is not told which format is sent, and turbulence and misalignment blur dense formats until they look alike.</p>
+<br clear="both">
 
 ## Publications
 
@@ -107,7 +95,7 @@ Two open problems I am working on now.
 
 ## Technical stack
 
-| | |
+| Area | Tools and methods |
 | :-- | :-- |
 | Deep learning models | CNN, BiLSTM, GRU, attention, Transformer, graph neural networks |
 | Methods | Multi-task learning, multi-view fusion, two-stage hybrid networks, conformal prediction for uncertainty |
