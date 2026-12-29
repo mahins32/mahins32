@@ -62,27 +62,29 @@ Three open projects on keeping laser links reliable, tested with measured fading
 
 ## Current research focus
 
-Both areas are work in progress.
+Two open problems I am working on now.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
-  <img src="assets/grid-light.svg" width="100%" alt="A line between an inverter and the grid: a fault strikes, the breakers open and the estimated range around the fault narrows">
+  <img src="assets/grid-light.svg" width="100%" alt="A nine-bus test grid with two inverters: a fault strikes, the faulted line opens and the estimated range narrows">
 </picture>
 <h3>Protection for inverter-rich grids</h3>
-<p>Physics-guided fault protection and localization for transmission lines in grids with many inverter-based resources and realistic measurement error.</p>
-<p><sub>Graph neural networks, conformal prediction, circuit-law verification</sub></p>
+<p>Physics-guided graph learning that finds the faulted line and locates the fault in grids with many inverter-based resources, under realistic measurement errors.</p>
+<p><b>Core gap:</b> inverters keep the fault current small, which weakens relays built for large fault currents, and engineers cannot yet trust a neural network to open a breaker on its own.</p>
+<p><sub>Graph neural networks, conformal prediction, fault location</sub></p>
 </td>
 <td width="50%" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/fso-dark.svg">
-  <img src="assets/fso-light.svg" width="100%" alt="A laser link around a building over an optical reflecting surface, with the receiver naming the modulation">
+  <img src="assets/fso-light.svg" width="100%" alt="A laser link around a building over an optical reflecting surface, with the receiver naming one of nine modulation formats">
 </picture>
 <h3>Blind AMC and optical IRS for 6G FSO</h3>
-<p>Uncertainty-aware modulation classification and adaptive control of optical reflecting surfaces under turbulence and misalignment.</p>
-<p><sub>Automatic modulation classification, optical IRS, free-space optics</sub></p>
+<p>Uncertainty-aware recognition of nine modulation formats, from BPSK to 256-QAM, on laser links steered by optical reflecting surfaces through turbulence and misalignment.</p>
+<p><b>Core gap:</b> the receiver is not told which format is sent, and a disturbed beam blurs dense formats such as 128-QAM and 256-QAM until they look alike.</p>
+<p><sub>Transformers, automatic modulation classification, optical IRS</sub></p>
 </td>
 </tr>
 </table>
