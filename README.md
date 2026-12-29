@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Saiful Islam Mahin, EEE undergraduate at University of Asia Pacific. A three-phase current recording with a fault and breaker trip, and a 16-QAM constellation blurred by turbulence.">
 </picture>
 
-Third-year EEE undergraduate at the University of Asia Pacific (CGPA 3.96) and research assistant at the Wireless Communication and Artificial Intelligence Lab (WiComAI).
+Third-year EEE undergraduate at the University of Asia Pacific and research assistant at the Wireless Communication and Artificial Intelligence Lab (WiComAI).
 I use machine learning on two physical systems: transmission-line protection and free-space optical links.
 Three conference papers in 2026, two as first author.
 
