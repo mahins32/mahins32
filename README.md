@@ -16,6 +16,16 @@ Three conference papers in 2026, two as first author.
 Four open projects on keeping laser links reliable, tested with measured fading and real satellite cloud images. The graphics replay results from each repository.
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/monsoonlink-dark.svg">
+  <img src="assets/monsoonlink-light.svg" align="left" width="410" alt="One monsoon day over Bangladesh with real clouds: two laser links move between eight sites and work 70% of the day, against 23% for two fixed sites, while radio fills the gaps">
+</picture>
+<h3><a href="https://github.com/mahins32/monsoonlink-bangladesh">MonsoonLink: lasers through the monsoon</a></h3>
+<p>Moves two satellite laser links between eight sites in Bangladesh before clouds arrive, with radio as backup.</p>
+<p><b>Laser works 82% of the monsoon, against 58% for two fixed sites</b> (simulated on six monsoons of real clouds, 6 dB cloud loss allowed)<br>
+<a href="https://github.com/mahins32/monsoonlink-bangladesh">Code</a> · <a href="https://github.com/mahins32/monsoonlink-bangladesh/blob/main/report/monsoonlink_report.pdf">Report</a> · <a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations">Earlier version</a></p>
+<br clear="both">
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/floor-dark.svg">
   <img src="assets/floor-light.svg" align="left" width="410" alt="Eight seconds of measured laser power with the predicted safe floor below it and the few misses circled">
 </picture>
@@ -43,16 +53,6 @@ Four open projects on keeping laser links reliable, tested with measured fading 
 <p>Finds failed mirrors on an optical surface from received power alone, while the link keeps carrying data.</p>
 <p><b>97% of faults found after 2 seconds, over 300 simulated panels with measured fading</b><br>
 <a href="https://github.com/mahins32/optical-irs-fault-finder">Code</a> · <a href="https://github.com/mahins32/optical-irs-fault-finder/blob/main/report/irs_fault_finder_report.pdf">Report</a></p>
-<br clear="both">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/monsoon-dark.svg">
-  <img src="assets/monsoon-light.svg" align="left" width="410" alt="One monsoon day over Bangladesh with real clouds: the laser link moves between eight ground stations, in service 83% of the day against 37% for one fixed station">
-</picture>
-<h3><a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations">Monsoon-aware laser ground stations</a></h3>
-<p>Moves a satellite laser link between eight ground stations in Bangladesh before the clouds arrive.</p>
-<p><b>In service 78% of the 2026 monsoon, against 39% for the best fixed station</b> (6 dB loss allowed in thin ice cloud)<br>
-<a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations">Code</a> · <a href="https://github.com/mahins32/monsoon-aware-optical-ground-stations/blob/main/report/monsoon_ground_stations_report.pdf">Report</a></p>
 <br clear="both">
 
 ## Current research focus
