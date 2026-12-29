@@ -59,23 +59,32 @@ Four open projects on keeping laser links reliable, tested with measured fading 
 
 Two open problems I am working on now.
 
+<table>
+<tr>
+<td width="50%" valign="top">
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/grid-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/grid-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
-  <img src="assets/grid-light.svg" align="left" width="410" alt="A nine-bus test grid with two inverters: a fault strikes, the faulted line opens and the estimated range narrows">
+  <img src="assets/grid-light.svg" width="100%" alt="A nine-bus test grid with two inverters: a fault strikes, the faulted line opens and the estimated range narrows">
 </picture>
 <h3>Protection for inverter-rich grids</h3>
 <p>Finding the faulted line and locating the fault with graph neural networks and conformal prediction, in grids with many inverter-based resources.</p>
 <p><b>Core gap:</b> inverters keep fault current small, which weakens classic relays, and engineers cannot yet trust a neural network to open a breaker.</p>
-<br clear="both">
-
+</td>
+<td width="50%" valign="top">
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fso-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/fso-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/fso-dark.svg">
-  <img src="assets/fso-light.svg" align="left" width="410" alt="A laser link around a building over an optical reflecting surface, with the receiver naming one of nine modulation formats">
+  <img src="assets/fso-light.svg" width="100%" alt="A laser link around a building over an optical reflecting surface, with the receiver naming one of nine modulation formats">
 </picture>
 <h3>Blind AMC and optical IRS for 6G FSO</h3>
 <p>Uncertainty-aware recognition of nine modulation formats, BPSK to 256-QAM, with Transformers, on laser links steered by an optical IRS.</p>
 <p><b>Core gap:</b> the receiver is not told which format is sent, and turbulence and misalignment blur dense formats until they look alike.</p>
-<br clear="both">
+</td>
+</tr>
+</table>
 
 ## Publications
 
